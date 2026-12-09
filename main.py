@@ -5,7 +5,9 @@ The setup sounds like an apology, and then the reason arrives: it hallucinated t
 Running this module produces exactly one line of text, always the same,
 and leaves it in the harness output folder while also echoing it to the
 terminal. Nothing here reads the clock, rolls dice, touches the network,
-or asks anyone for anything, so a second run is byte-for-byte the first.
+or asks anyone for anything, so a second run is byte-for-byte identical
+to the first. The line itself never changes: it is assembled from fixed
+word fragments, never from input, the clock, or the network.
 """
 
 from pathlib import Path
